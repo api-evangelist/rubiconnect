@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Enterprise business-messaging (CPaaS) platform for RCS Business Messaging and WhatsApp Business, exposing a REST API with a public OpenAPI contract and a hosted MCP server with 18 tools for messaging, campaigns, templates, and analytics.
+RubiConnect provides an enterprise‑grade CPaaS platform enabling businesses to engage customers via official Google RCS Business Messaging, WhatsApp Business API, SMS, and AI‑driven conversational agents. The service offers rich, interactive, automated conversations across favourite channels, with tools for messaging, campaigns, templates, analytics, and a hosted MCP server exposing a public OpenAPI contract.
 
 **Areas:** CPaaS · Communications APIs · Business Messaging · RCS · WhatsApp Business · SMS · Marketing & Campaigns · Conversational AI · MCP · AI Agents
 
@@ -72,13 +72,14 @@ Enterprise business-messaging (CPaaS) platform for RCS Business Messaging and Wh
 
 Everything profiled for RubiConnect is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rubiconnect/](https://apis.io/providers/rubiconnect/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (6)
 
 - [RubiConnect MCP Server](https://apis.io/apis/rubiconnect/rubiconnect-mcp-server/) — Hosted MCP server exposing 18 tools for messaging, templates, campaigns, agents, analytics, and media. Auth via OAuth 2.0/PKCE or API key.
 - [RubiConnect Campaigns API](https://apis.io/apis/rubiconnect/rubiconnect-campaigns-api/) — The Campaigns API from RubiConnect — 1 operation(s) for campaigns.
 - [RubiConnect Capabilities API](https://apis.io/apis/rubiconnect/rubiconnect-capabilities-api/) — The Capabilities API from RubiConnect — 1 operation(s) for capabilities.
 - [RubiConnect Messages API](https://apis.io/apis/rubiconnect/rubiconnect-messages-api/) — The Messages API from RubiConnect — 1 operation(s) for messages.
 - [RubiConnect Webhooks API](https://apis.io/apis/rubiconnect/rubiconnect-webhooks-api/) — The Webhooks API from RubiConnect — 1 operation(s) for webhooks.
+- [RubiConnect Flows API](https://apis.io/apis/rubiconnect/rubiconnect-flows-api/) — The Flows API from RubiConnect — triggerFlow starts a conversation flow for a recipient and injects custom parameters into the flow context for template…
 
 ### Published properties
 
@@ -96,42 +97,78 @@ Model Context Protocol servers that expose the API to agents.
 
 - [RubiConnect MCP Server](https://apis.io/servers/rubiconnect/rubiconnect-mcp-server/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [RubiConnect Agentic Access](https://apis.io/agentic-access/rubiconnect/rubiconnect-agentic-access/)
+
+#### JSON Schema (11)
+
+The data models the API reads and writes.
+
+- [CapabilityCheckRequest](https://apis.io/schemas/rubiconnect/rubiconnect-capability-check-request/)
+- [CapabilityCheckResponse](https://apis.io/schemas/rubiconnect/rubiconnect-capability-check-response/)
+- [CreateCampaignRequest](https://apis.io/schemas/rubiconnect/rubiconnect-create-campaign-request/)
+- [CreateCampaignResponse](https://apis.io/schemas/rubiconnect/rubiconnect-create-campaign-response/)
+- [GetCampaignResponse](https://apis.io/schemas/rubiconnect/rubiconnect-get-campaign-response/)
+- [MessageReceivedEvent](https://apis.io/schemas/rubiconnect/rubiconnect-message-received-event/)
+- [MessageStatusUpdatedEvent](https://apis.io/schemas/rubiconnect/rubiconnect-message-status-updated-event/)
+- [SendMessageRequest](https://apis.io/schemas/rubiconnect/rubiconnect-send-message-request/)
+- [SendMessageResponse](https://apis.io/schemas/rubiconnect/rubiconnect-send-message-response/)
+- [TriggerFlowRequest](https://apis.io/schemas/rubiconnect/rubiconnect-trigger-flow-request/)
+- [TriggerFlowResponse](https://apis.io/schemas/rubiconnect/rubiconnect-trigger-flow-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Rubiconnect Context](https://apis.io/jsonld/rubiconnect/rubiconnect-context/)
+
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Rubiconnect Openapi Overlay](https://apis.io/overlays/rubiconnect/rubiconnect-openapi-overlay/)
+- [RubiConnect Openapi Overlay](https://apis.io/overlays/rubiconnect/rubiconnect-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RubiConnect API Rules](https://apis.io/rules/rubiconnect/rubiconnect-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Rubiconnect Authentication](https://apis.io/security/rubiconnect/rubiconnect-authentication/)
-- [Rubiconnect Domain Security](https://apis.io/security/rubiconnect/rubiconnect-domain-security/)
+- [RubiConnect Authentication](https://apis.io/security/rubiconnect/rubiconnect-authentication/)
+- [RubiConnect Domain Security](https://apis.io/security/rubiconnect/rubiconnect-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Rubiconnect Scopes](https://apis.io/scopes/rubiconnect/rubiconnect-scopes/)
+- [RubiConnect Scopes](https://apis.io/scopes/rubiconnect/rubiconnect-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Rubiconnect Plans Pricing](https://apis.io/plans/rubiconnect/rubiconnect-plans-pricing/)
+- [RubiConnect Plans Pricing](https://apis.io/plans/rubiconnect/rubiconnect-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Rubiconnect Rate Limits](https://apis.io/rate-limits/rubiconnect/rubiconnect-rate-limits/)
+- [RubiConnect Rate Limits](https://apis.io/rate-limits/rubiconnect/rubiconnect-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.rubiconnect.com/en)
+- [Documentation](https://rubiconnect.com/en/guides)
+- [Pricing](https://rubiconnect.com/en/pricing)
 - [Sign up](https://console.rubiconnect.com/en?view=signUp)
 - [Blog](https://rubiconnect.com/en/blog)
 - [Terms of service](https://rubiconnect.com/en/terms)
@@ -140,7 +177,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.5** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -151,7 +188,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 25.6 |
 | Access clarity | 34.2 |
 
-**Agent readiness 41.8** — agent-ready (gated down from agent-native)
+**Agent readiness 43.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -174,6 +211,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 40.0** — Telecommunications
 
